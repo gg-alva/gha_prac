@@ -14,4 +14,4 @@ jobs:
     steps:
       - name: Say Hello from an inline JavaScript script
         run: |
-          console.log("Hello from an inline JavaScript script in a GitHub Action Workflow!");
+          echo "Hello from an inline JavaScript script in a GitHub Action Workflow!"
